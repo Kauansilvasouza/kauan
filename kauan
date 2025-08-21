@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Flamengo - O Mais Querido</title>
+  <style>
+    /* ===== Estilos globais ===== */
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #121212;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url("https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Flamengo_Logo_2019.svg/1200px-Flamengo_Logo_2019.svg.png") no-repeat center/cover;
+      color: #fff;
+      padding: 150px 20px;
+      text-align: center;
+      position: relative;
+      background-size: contain;
+      background-position: center;
+      border-bottom: 4px solid #e60012;
+    }
+    header h1 {
+      font-size: 3.5em;
+      text-shadow: 3px 3px 8px #000;
+      font-weight: bold;
+    }
+
+    nav {
+      background: #e60012;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+    nav a {
+      color: #fff;
+      font-size: 1.1em;
+      font-weight: 500;
+      text-decoration: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+    nav a:hover {
+      background: #fff;
+      color: #e60012;
+      transform: scale(1.05);
+    }
+
+    main {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      margin-bottom: 60px;
+      padding: 40px;
+      border-radius: 12px;
+      background: #1f1f1f;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+      transition: all 0.3s ease-in-out;
+    }
+    section:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+    }
+    section h2 {
+      color: #e60012;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    figure {
+      margin: 20px 0;
+      text-align: center;
+    }
+    figure img {
+      max-width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+    figcaption {
+      font-size: 0.9em;
+      margin-top: 8px;
+      color: #ddd;
+    }
+
+    /* Cards de dicas */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #2a2a2a;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      background: #333;
+    }
+    .card h3 {
+      color: #e60012;
+      font-size: 1.6em;
+      margin-bottom: 15px;
+    }
+
+    /* Formulário */
+    form {
+      background: #333;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+    }
+    form label {
+      display: block;
+      margin-top: 15px;
+      color: #fff;
+      font-size: 1.1em;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #444;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      background: #222;
+      color: #fff;
+      font-size: 1.1em;
+    }
+    form input:focus, form textarea:focus {
+      border-color: #e60012;
+      outline: none;
+    }
+    form button {
+      padding: 12px 25px;
+      background: #e60012;
+      color: #fff;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+    form button:hover {
+      background: #d50000;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #e60012;
+      font-size: 1em;
+      color: #fff;
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.4);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Flamengo - O Mais Querido</h1>
+  </header>
+
+  <nav aria-label="Navegação principal">
+    <ul>
+      <li><a href="#sobre">Sobre o Clube</a></li>
+      <li><a href="#historia">História</a></li>
+      <li><a href="#cadastro">Cadastro</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Seção sobre -->
+    <section id="sobre">
+      <h2>O que é o Flamengo?</h2>
+      <figure>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSwCMvGyWCkGIa21dOvZRY48DvkvncXJTt1A&s" alt="Imagem do Flamengo">
+        <figcaption>Clube de futebol com uma das maiores torcidas do mundo.</figcaption>
+      </figure>
+      <p>
+        O Clube de Regatas do Flamengo é um dos maiores e mais tradicionais clubes de futebol do Brasil. Fundado em 1895, o Flamengo é conhecido por sua enorme torcida e suas conquistas históricas, tanto nacionais quanto internacionais.
+      </p>
+    </section>
+
+    <!-- Seção de história -->
+    <section id="historia">
+      <h2>História do Flamengo</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Fundação</h3>
+          <p>O Flamengo foi fundado em 17 de novembro de 1895, inicialmente como um clube de remo.</p>
+        </div>
+        <div class="card">
+          <h3>Primeiro Título</h3>
+          <p>Em 1914, o Flamengo conquistou seu primeiro título do Campeonato Carioca.</p>
+        </div>
+        <div class="card">
+          <h3>Conquistas Internacionais</h3>
+          <figure>
+
+          </figure>
+          <p>O Flamengo conquistou duas Copas Libertadores e um Mundial de Clubes, se destacando internacionalmente.</p>
+        </div>
+        <div class="card">
+          <h3>A Torcida</h3>
+          <p>O Flamengo possui uma das maiores e mais apaixonadas torcidas do mundo, conhecida como "Nação Rubro-Negra".</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de cadastro -->
+    <section id="cadastro" aria-label="Formulário de cadastro para novidades do Flamengo">
+      <h2>Cadastre-se para receber novidades</h2>
+      <form>
+        <label for="nome">Nome:</label>
+        <input id="nome" type="text" name="nome" required>
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" required>
+
+        <label for="msg">Mensagem:</label>
+        <textarea id="msg" name="msg" rows="4"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Fan Site do Flamengo - Criado para estudo de acessibilidade</p>
+  </footer>
+</body>
+</html>
